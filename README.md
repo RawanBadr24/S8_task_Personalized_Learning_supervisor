@@ -95,9 +95,9 @@ The main implementation is provided as a Jupyter notebook.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/RawanBadr24/S9_task_Personalized_Learning_supervisor.git
+git clone https://github.com/RawanBadr24/S8_task_Personalized_Learning_supervisor.git
 
-cd S9_task_Personalized_Learning_supervisor
+cd S8_task_Personalized_Learning_supervisor
 ```
 
 ### 2. Install Python dependencies
