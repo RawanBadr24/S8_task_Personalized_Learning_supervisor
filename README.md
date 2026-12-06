@@ -17,7 +17,6 @@ Unlike a fixed sequential pipeline, the Supervisor uses the LLM to decide which 
 - Resource evaluation based on relevance, learner level, preferences, and constraints.
 - Resource ranking, with the most suitable resources first.
 - A structured, progressive learning roadmap.
-- Export of the roadmap and resource data to JSON and CSV.
 - Supervisor-controlled follow-up searches when the evaluation stage identifies gaps.
 
 ## Multi-Agent Architecture
@@ -77,7 +76,6 @@ The Supervisor uses `output_mode="full_history"` so it can receive the worker's 
 - Hugging Face API
 - YouTube Data API
 - Tavily Search API
-- JSON and CSV
 
 ## Repository Contents
 
@@ -148,18 +146,3 @@ The system can use the following optional credentials:
 
 In Google Colab, add any keys you have under **Secrets** (the key icon in the left sidebar), using the exact variable names above. Enable notebook access to each secret.
 
-## Output Files
-
-After the workflow finishes, the notebook extracts the structured outputs and saves:
-
-| File | Description |
-|---|---|
-| `learning_roadmap.json` | Structured learning roadmap, including stages and activities. |
-| `resources.csv` | Resource list with platform, title, URL, description, and available evaluation fields. |
-| `agent_outputs.json` | Text outputs grouped by agent. |
-
-The notebook saves these files to:
-
-```text
-/content/learning_discovery_outputs/
-```
