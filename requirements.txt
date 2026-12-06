@@ -1,0 +1,11 @@
+# Core agent framework
+langchain
+langgraph
+langgraph-supervisor
+langchain-ollama
+
+# HTTP requests for external resource-search APIs
+requests
+
+# Data validation / structured data support
+pydantic
